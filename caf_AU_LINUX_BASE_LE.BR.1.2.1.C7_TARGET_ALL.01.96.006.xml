@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="git://codeaurora.org/quic/le" name="caf-le" review="null"/>
+  <remote fetch="https://source.codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="LE.BR.1.2.1.c7"/>
+  <project name="device/qcom/common" revision="807eea3c7b5dfe890cb32bd028ef1b3eede24e84" upstream="LE.BR.1.2.1.c7"/>
+  <project name="quic/filesystems/fs/external/mtd-utils" path="filesystems/mtd-utils" revision="405213a68806580f6bd38a077e5afc31aa470858" upstream="LE.BR.1.2.1.c7"/>
+  <project name="kernel/lk" path="bootable/bootloader/lk" revision="dde34af4da1e8e1112a3d9e6c6c1def01a21a61c" upstream="LE.BR.1.2.1.c7"/>
+  <project name="kernel/msm-3.18" path="kernel" revision="8fd9f2e080ab3c3cc16a6f1c83157440a112f851" upstream="LE.BR.1.2.1.c7"/>
+  <project name="quic/le/mdm/reboot-daemon" path="reboot-daemon" revision="1ec3812e95b2541dce8a1a0130c29be766edae99" upstream="LE.BR.1.2.1.c7"/>
+  <project name="quic/le/oe/conf" path="oe-core/build/conf" revision="0bb76b109ff570990711d1ce74a1f44b16b1c519" upstream="LE.BR.1.2.1.c7"/>
+  <project name="quic/le/oe/recipes" path="oe-core/meta-msm" revision="271fc64b90a6e39f1bb759e0821988f820aca1b8" upstream="LE.BR.1.2.1.c7"/>
+  <project name="openembedded/bitbake" path="oe-core/bitbake" remote="caf-le" revision="baec2940c2b4ec792cacad5cc8d8056d9162919b"/>
+  <project name="openembedded/openembedded-core" path="oe-core" remote="caf-le" revision="3c78468f12296abd02abce6eeac0f69bc7509958"/>
+  <project name="platform/bootable/recovery" path="bootable/recovery" revision="26c68f7518fec0d68530057c20cea4a4f895f710" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/build" path="bootable/scripts" revision="46717c2f65fb20206a09bcb576885f19d2c6cfe7" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/external/bluetooth/bluez" path="external/bluetooth/bluez" revision="92cf8ba5524e229e0b7933ecdd7d394d1adddc1e" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/external/compat-wireless" path="external/compat-wireless" revision="919783d4573a3bdad27aca38d5f17a26490a1d2b" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/external/libselinux" path="external/libselinux" revision="688d9a9af67df161b48ff92c63c06fdf91fb5976" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/external/qrngd" path="external/qrngd" revision="29b7068bf5fb64f09c1f83823ac1737a1f36b7f1" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/external/safe-iop" path="external/safe-iop" revision="07073634e2e3aa4f518e36ed5dec3aabc549d5fb" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/external/wpa_supplicant_8" path="external/wpa_supplicant_8" revision="cc8daf8dd45cdd55fc4721719ce136c58328a620" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/hardware/libhardware" path="hardware/libhardware" revision="440ddaf9d75e398848bdb4d0757967d5403945e8" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/hardware/qcom/gps" path="hardware/qcom/gps" revision="6919d864a9864aaa450ed3347bc9c41043e18bec" upstream="LE.BR.1.2.1.c7"/>
+  <project name="quic/le/platform/init_mss" path="init_mss" revision="41bf942bbbb0b32aa8f588c2475ff847c13d6817" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/system/core" path="system/core" revision="dd72ed8c45bb873f7159a94fb30269b6f1a216af" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/system/extras" path="system/extras" revision="8bb53f7d377b12b8e49313c01658382c1f7a1a11" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/vendor/qcom-opensource/data-ipa-cfg-mgr" path="data-ipa-cfg-mgr" revision="b891325bb3381b386fbfa73e2cfedcff2c970f19" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/vendor/qcom-opensource/dataservices" path="data-oss" revision="21e5e4454102134ee837827edbf6a390da0fd7ef" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/vendor/qcom-opensource/kernel-tests/mm-audio" path="qcom-opensource/mm-audio" revision="eac125d36533b535985713e7c64136e035b7a300" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/vendor/qcom-opensource/kernel/kernel-tests" path="qcom-opensource/kernel/kernel-tests" revision="ca4b75f7f2745547825adc8e0be842abc462a3f0" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/vendor/qcom-opensource/location" path="qcom-opensource/location" revision="2c9a02b6ffb3931e9cf136846acef882d0d6cb93" upstream="LE.BR.1.2.1.c7"/>
+  <project name="quic/le/platform/vendor/qcom-opensource/shortcut-fe" path="shortcut-fe" revision="73fbffc184f3fefda1c5c68269fcc243612cdc14" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/vendor/qcom-opensource/wlan/qcacld-2.0" path="wlan/qcacld-2.0" revision="3e1cb05548c8ffc11d498ff8276393c45e76ecef" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/vendor/qcom-opensource/wlan/tools" path="wlan/tools" revision="1cfeeb4178178b56a07cf48b0fdf522398fac587" upstream="LE.BR.1.2.1.c7"/>
+  <project name="platform/vendor/qcom-opensource/wlan/utils/sigma-dut" path="wlan/utils/sigma-dut" revision="59311ac21ffe53fde532b70493e5178194534bfc" upstream="LE.BR.1.2.1.c7"/>
+  <project name="quic/le/qcom-opensource/mdm-init" path="mdm-init" revision="3ece5ba157635de592fac9e8db7eb50fe1680eaf" upstream="LE.BR.1.2.1.c7"/>
+</manifest>
