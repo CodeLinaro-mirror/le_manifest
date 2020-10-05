@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="git://codeaurora.org/quic/le" name="caf-le" review="null"/>
+  <remote fetch="https://source.codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="LNX.LE.4.0"/>
+  <project name="device/qcom/common" revision="4aaabcf40ecff001ba744459109d510a1b95f98c" upstream="LNX.LE.4.0"/>
+  <project name="kernel/lk" path="bootable/bootloader/lk" revision="671541e5400d2f9f3706a3f25978c85a14118d28" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="kernel/msm-3.10" path="kernel" revision="86f60b0e4f248f8c25aa87526231517ca650bcf9" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="quic/le/mdm/reboot-daemon" path="reboot-daemon" revision="d04220ee2b1b46e19369137117bf82cd92e5420a" upstream="LNX.LE.4.0"/>
+  <project name="quic/le/mdm/webserver" path="webserver" revision="3e7fa52cc6b4b28bce7e940fdea3acc66e5e6f37" upstream="LNX.LE.4.0"/>
+  <project name="quic/le/oe/conf" path="oe-core/build/conf" revision="981b9bae5416c4ce59aafa1e3b95e79f4481470b" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="quic/le/oe/recipes" path="oe-core/meta-msm" revision="5f0fa76d4b67b4dfb46651f30b91accec571d18f" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="openembedded/bitbake" path="oe-core/bitbake" remote="caf-le" revision="adc041fd9e3def29cdf9c1ae4849c5383bac46e5"/>
+  <project name="openembedded/openembedded-core" path="oe-core" remote="caf-le" revision="746e8ffa66850bf9050cd6baf94eb76c492eb535"/>
+  <project name="platform/bootable/recovery" path="bootable/recovery" revision="625f550757173b78570d48598f76c8f714edb02d" upstream="LNX.LE.4.0"/>
+  <project name="platform/build" path="bootable/scripts" revision="22f65d2980366e342037d216aca971f71ec997ff" upstream="LNX.LE.4.0"/>
+  <project name="platform/external/compat-wireless" path="external/compat-wireless" revision="623ecd78fb1efe385a37bb23fc0c2e3aebb357eb" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="platform/external/qrngd" path="external/qrngd" revision="29b7068bf5fb64f09c1f83823ac1737a1f36b7f1" upstream="LNX.LE.4.0"/>
+  <project name="platform/external/safe-iop" path="external/safe-iop" revision="07073634e2e3aa4f518e36ed5dec3aabc549d5fb" upstream="LNX.LE.4.0"/>
+  <project name="platform/external/wpa_supplicant_8" path="external/wpa_supplicant_8" revision="5fe2fe79b3e0429bb5d247dae8a575d67a1b5d19" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="platform/external/yaffs2" path="external/yaffs2" revision="1ac90c1449ec5ba35aab51203819cc003586990c" upstream="LNX.LE.4.0"/>
+  <project name="platform/hardware/libhardware" path="hardware/libhardware" revision="7778e772555650c3f749909ea1457120038c76a2" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="platform/hardware/qcom/gps" path="hardware/qcom/gps" revision="969d22151a0f2f476b7d1baa58241bfdb6523e8f" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="quic/le/platform/init_mss" path="init_mss" revision="ff842729538b87e67cc7bf799bae39f65f62da7d" upstream="LNX.LE.4.0"/>
+  <project name="platform/system/core" path="system/core" revision="1fe3476b7a20af54cac72ae24c00f6920b1e9287" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="platform/vendor/qcom-opensource/data-ipa-cfg-mgr" path="data-ipa-cfg-mgr" revision="e87468ac4dc8b61e397c10a61b62b19b9e585a96" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="platform/vendor/qcom-opensource/dataservices" path="data-oss" revision="22b96bca69e1f4ed063ca41f7c3cb4e130e39aba" upstream="LNX.LE.4.0"/>
+  <project name="platform/vendor/qcom-opensource/kernel-tests/mm-audio" path="qcom-opensource/mm-audio" revision="7de43537ebd47fc609a438935fb5fa15fa8617ae" upstream="LNX.LE.4.0"/>
+  <project name="platform/vendor/qcom-opensource/kernel/kernel-tests" path="qcom-opensource/kernel/kernel-tests" revision="6cd159999f51c1d4a19fc58ff1a125199b1ef2e3" upstream="refs/heads/LNX.LE.4.2"/>
+  <project name="platform/vendor/qcom-opensource/wlan/qcacld-2.0" path="wlan/qcacld-2.0" revision="c3ac7f485065de97747fadd3a1e6eb0edc7aedec" upstream="refs/heads/le.4.0.4.1"/>
+  <project name="quic/le/platform/vendor/qcom/krypton" path="device/qcom/krypton" revision="0e9ecde05703cabd891c4e0937f5e8b05ba17846" upstream="LNX.LE.4.0"/>
+</manifest>
